@@ -409,7 +409,7 @@
     <div class="pill">⚡ <b>Live</b>&nbsp;Updates</div>
   </div>
 
-  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" target="_blank" rel="noopener">
+  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" rel="noopener" onclick="return joinChannel(event, this.href);">
     <span class="cta-icon">✈️</span>
     <span>
       JOIN TELEGRAM CHANNEL
@@ -461,7 +461,7 @@
 </section>
 
 <section class="final-cta">
-  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" target="_blank" rel="noopener">
+  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" rel="noopener" onclick="return joinChannel(event, this.href);">
     <span class="cta-icon">✈️</span>
     <span>Join Telegram Channel Now</span>
   </a>
@@ -471,6 +471,14 @@
   <div>© 2026 Amit Cricket Prediction</div>
   <div class="ball">🏏</div>
 </footer>
+
+<script>
+  function joinChannel(e, url){
+    e.preventDefault();
+    window.location.href = url;
+    return false;
+  }
+</script>
 
 </body>
 </html>

@@ -91,14 +91,15 @@
   }
 
   #hero-image-placeholder{
-    width:92px;
-    height:92px;
+    width:96px;
+    height:96px;
     margin:0 auto 14px;
     border-radius:50%;
     border:2px dashed var(--gold-1);
-    background:#1b1b1b;
+    background:#1f2124;
     position:relative;
     flex-shrink:0;
+    overflow:hidden;
   }
   #hero-image-placeholder::before{
     content:'';
@@ -110,11 +111,9 @@
     animation:rotate-ring 6s linear infinite;
     opacity:0.6;
   }
-  #hero-image-placeholder img{
+  #hero-image-placeholder svg{
     width:100%;
     height:100%;
-    object-fit:contain;
-    border-radius:50%;
     display:block;
   }
   @keyframes rotate-ring{
@@ -281,223 +280,3 @@
     text-transform:uppercase;
     color:var(--text-2);
     margin-bottom:8px;
-  }
-  .section-title{
-    text-align:center;
-    font-family:var(--serif);
-    font-size:24px;
-    font-weight:700;
-    color:var(--white-0);
-    margin-bottom:28px;
-  }
-
-  .features{
-    max-width:520px;
-    margin:10px auto 0;
-    padding:36px 20px 10px;
-  }
-  .feature-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:11px;
-  }
-  .feature-card{
-    background:var(--panel);
-    border:1px solid var(--panel-line);
-    border-radius:15px;
-    padding:18px 14px;
-    text-align:left;
-    transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;
-  }
-  .feature-card:hover{
-    transform:translateY(-4px);
-    box-shadow:0 14px 26px -12px rgba(212,175,55,0.35);
-    border-color:var(--gold-1);
-  }
-  .feature-icon{
-    font-size:20px;
-    margin-bottom:10px;
-    display:block;
-  }
-  .feature-card h3{
-    font-family:var(--serif);
-    font-size:14.5px;
-    font-weight:700;
-    margin-bottom:5px;
-    color:var(--white-0);
-  }
-  .feature-card p{
-    font-size:11.5px;
-    color:var(--text-1);
-    line-height:1.5;
-  }
-
-  /* ================= DISCLAIMER ================= */
-  .disclaimer{
-    max-width:520px;
-    margin:34px auto 0;
-    padding:0 20px;
-  }
-  .disclaimer-box{
-    border:1px dashed var(--panel-line);
-    border-radius:14px;
-    padding:16px 16px;
-    background:rgba(255,255,255,0.015);
-  }
-  .disclaimer-box h4{
-    font-size:11.5px;
-    color:var(--gold-1);
-    margin-bottom:7px;
-    letter-spacing:0.02em;
-  }
-  .disclaimer-box p{
-    font-size:10.5px;
-    line-height:1.6;
-    color:var(--text-2);
-  }
-
-  /* ================= FINAL CTA ================= */
-  .final-cta{
-    max-width:520px;
-    margin:38px auto 0;
-    padding:0 20px;
-    text-align:center;
-  }
-
-  /* ================= FOOTER ================= */
-  footer{
-    text-align:center;
-    padding:34px 20px 44px;
-    color:var(--text-2);
-    font-size:11px;
-  }
-  footer .ball{
-    margin-top:12px;
-    font-size:18px;
-    opacity:0.5;
-  }
-
-  @media (max-width:380px){
-    .feature-grid{grid-template-columns:1fr;}
-  }
-
-  @media (prefers-reduced-motion: reduce){
-    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important;}
-  }
-</style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '799866949849545');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=799866949849545&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-  
-</head>
-<body>
-
-<div class="seam-strip"></div>
-<div class="topbar"><span class="dot"></span> CHANNEL LIVE &amp; ACTIVE</div>
-
-<section class="hero">
-  <div id="hero-image-placeholder">
-    <img src="WhatsApp Image 2026-11-30 at 8.38.03 AM.jpeg" alt="Kabir Oberoi Official">
-  </div>
-
-  <div class="badge-row">
-    <div class="live-badge"><span class="live-dot"></span> CRICKET UPDATES DAILY</div>
-  </div>
-
-  <div class="channel-label">Official Telegram Channel</div>
-  <h1>KABIR OBEROI<br>CRICKET PREDICTION</h1>
-  <p class="hero-sub">Match Analysis &middot; Cricket Updates &middot; Free Learning</p>
-
-  <div class="pill-row">
-    <div class="pill">🏏 <b>Match</b>&nbsp;Analysis</div>
-    <div class="pill">📊 <b>Team</b>&nbsp;Insights</div>
-    <div class="pill">⚡ <b>Live</b>&nbsp;Updates</div>
-  </div>
-
-  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" rel="noopener" onclick="return joinChannel(event, this.href);">
-    <span class="cta-icon">✈️</span>
-    <span>
-      JOIN TELEGRAM CHANNEL
-      <span class="cta-sub">Tap Karo &amp; Abhi Join Karo</span>
-    </span>
-  </a>
-
-  <div class="cta-note">
-    <span>✓ Free to Join</span>
-    <span>✓ No Charges</span>
-    <span>✓ Instant Access</span>
-  </div>
-
-  <div class="scroll-hint"><span>MORE BELOW</span><span class="arrow">⌄</span></div>
-</section>
-
-<section class="features">
-  <div class="section-label">What You Get</div>
-  <div class="section-title">Everything in one place</div>
-  <div class="feature-grid">
-    <div class="feature-card">
-      <span class="feature-icon">🏏</span>
-      <h3>Match Analysis</h3>
-      <p>Pre-match &amp; in-match breakdowns for major cricket fixtures.</p>
-    </div>
-    <div class="feature-card">
-      <span class="feature-icon">📈</span>
-      <h3>Team Form &amp; Stats</h3>
-      <p>Recent form, pitch notes and head-to-head data.</p>
-    </div>
-    <div class="feature-card">
-      <span class="feature-icon">📚</span>
-      <h3>Free Learning</h3>
-      <p>Understand cricket analysis from basics to advanced.</p>
-    </div>
-    <div class="feature-card">
-      <span class="feature-icon">⚡</span>
-      <h3>Live Updates</h3>
-      <p>Timely alerts as match situations develop.</p>
-    </div>
-  </div>
-</section>
-
-<section class="disclaimer">
-  <div class="disclaimer-box">
-    <h4>⚠ Disclaimer</h4>
-    <p>All content shared on this channel is purely for educational and informational purposes. Cricket outcomes are unpredictable and no result can be assured. Viewer discretion is advised.</p>
-  </div>
-</section>
-
-<section class="final-cta">
-  <a class="cta-btn" href="https://t.me/+fdA6QIV4xOkyMGQ1" rel="noopener" onclick="return joinChannel(event, this.href);">
-    <span class="cta-icon">✈️</span>
-    <span>Join Telegram Channel Now</span>
-  </a>
-</section>
-
-<footer>
-  <div>© 2026 Kabir Oberoi Cricket Prediction</div>
-  <div class="ball">🏏</div>
-</footer>
-
-<script>
-  function joinChannel(e, url){
-    e.preventDefault();
-    window.location.href = url;
-    return false;
-  }
-</script>
-
-</body>
-</html>
